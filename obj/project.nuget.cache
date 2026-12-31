@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "TRC9oSD+UFE=",
+  "dgSpecHash": "TBNP3V8p+Kg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Asier\\Pictures\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Asier\\Documents\\prog\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asier\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.15\\microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Asier\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Asier\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Asier\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.15\\microsoft.netcore.app.host.win-x64.10.0.15.nupkg.sha512"
+  ],
   "logs": []
 }

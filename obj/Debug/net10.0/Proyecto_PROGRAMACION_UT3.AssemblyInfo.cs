@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Proyecto_PROGRAMACION_UT3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f18c8d02c679b0aef7fbecb222114471ec217d9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7b5ea988b06fd10be8545b856506d6f47093be19")]
 [assembly: System.Reflection.AssemblyProductAttribute("Proyecto_PROGRAMACION_UT3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Proyecto_PROGRAMACION_UT3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

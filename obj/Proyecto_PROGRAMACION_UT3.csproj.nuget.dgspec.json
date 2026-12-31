@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Asier\\Pictures\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj": {}
+    "C:\\Users\\Asier\\Documents\\prog\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Asier\\Pictures\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj": {
+    "C:\\Users\\Asier\\Documents\\prog\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Asier\\Pictures\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj",
+        "projectUniqueName": "C:\\Users\\Asier\\Documents\\prog\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj",
         "projectName": "Proyecto_PROGRAMACION_UT3",
-        "projectPath": "C:\\Users\\Asier\\Pictures\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj",
+        "projectPath": "C:\\Users\\Asier\\Documents\\prog\\Proyecto_PROGRAMACION_UT3\\Proyecto_PROGRAMACION_UT3.csproj",
         "packagesPath": "C:\\Users\\Asier\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Asier\\Pictures\\Proyecto_PROGRAMACION_UT3\\obj\\",
+        "outputPath": "C:\\Users\\Asier\\Documents\\prog\\Proyecto_PROGRAMACION_UT3\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Asier\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -39,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -56,12 +56,30 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
